@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-12",
+    "event": "DevFest Łódź",
+    "title": "Session TBA",
+    "time": "Time TBA",
+    "url": "https://gdg.community.dev/events/details/google-gdg-lodz-presents-devfest-lodz-2026/"
+  },
+  {
+    "date": "2026-12-01",
+    "event": "AI Builders Warsaw",
+    "title": "Install and Use Google Cloud Developer Plugin in Antigravity",
+    "time": "18:30 CET",
+    "url": "https://lu.ma/waw-dec1"
+  },
+  {
     "date": "2026-11-21",
     "event": "DevFest Warszawa",
     "title": "Event-Driven AI Pipelines on GCP: From Eventarc to LLMs",
